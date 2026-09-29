@@ -22,7 +22,7 @@ Live site link : https://abid-tech.github.io/React_password_generator/
 ## Technologies Used
 
 - React.js
-- JavaScript
+- TypeScript
 - CSS3
 - Bootstrap
 - Font Awesome
@@ -34,9 +34,9 @@ Live site link : https://abid-tech.github.io/React_password_generator/
 ```bash
 src/
 │
-├── App.jsx
+├── App.tsx
 ├── App.css
-└── main.jsx
+└── main.tsx
 ```
 
 ---
@@ -98,7 +98,7 @@ npm run dev
 - Dark mode support
 - Password history
 - Option to avoid duplicate characters
-- Mobile optimization improvements
+
 
 ---
 
